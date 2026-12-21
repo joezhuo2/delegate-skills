@@ -1,6 +1,6 @@
 ---
 name: kiro-delegate
-description: Delegate a self-contained task to Kiro CLI running Claude Opus, Sonnet or Haiku 5.5, as an extra worker beside normal subagents. Use when a task is well-specified, bounded, and can run headless (implementation, tests, docs, reviews, research), and the Kiro CLI is installed and logged in. Follow the delegate-skills level (low, medium, ultra) given in session context.
+description: Delegate a self-contained task to Kiro CLI running Claude Opus, Sonnet or Haiku (newest available), as an extra worker beside normal subagents. Use when a task is well-specified, bounded, and can run headless (implementation, tests, docs, reviews, research), and the Kiro CLI is installed and logged in. Follow the delegate-skills level (low, medium, ultra) given in session context.
 ---
 
 # kiro-delegate
