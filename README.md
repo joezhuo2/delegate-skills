@@ -1,5 +1,8 @@
 <h1 align="center">delegate-skills</h1>
 
+> [!IMPORTANT]
+> Moved to [joezhuo2/skills](https://github.com/joezhuo2/skills/tree/main/delegate-skills). This repo is archived and gets no updates.
+
 <p align="center">
   <a href="https://www.npmjs.com/package/delegate-skills"><img src="https://img.shields.io/npm/v/delegate-skills?logo=npm&color=orange" alt="npm"></a>
   <a href="https://www.npmjs.com/package/delegate-skills"><img src="https://img.shields.io/npm/dt/delegate-skills?logo=npm&color=blue" alt="downloads"></a>
